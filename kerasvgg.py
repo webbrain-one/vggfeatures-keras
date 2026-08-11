@@ -53,8 +53,8 @@ def VGG_16(weights_path=None):
         model.load_weights(weights_path)
 
     #Remove the last two layers to get the 4096D activations
-    model.layers.pop()
-    model.layers.pop()
+    model.pop()
+    model.pop()
 
     return model
     
